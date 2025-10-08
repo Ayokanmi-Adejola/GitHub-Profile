@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link
+      rel="icon"
+      href="resources/favicon.ico"
+      type="image/x-icon"
+      sizes="96x96"
+    />
+
+    <title>GitHub Profile | devChallenges.io</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <!-- Header Section -->
+      <header class="header">
+        <div class="hero-section">
+          <img
+            src="resources/hero-image-github-profile.jpg"
+            srcset="resources/hero-image-github-profile-sm.jpg 480w, resources/hero-image-github-profile.jpg 1200w"
+            sizes="(max-width: 412px) 90vw, (max-width: 1024px) 80vw, 600px"
+            alt="GitHub Profile Hero"
+            class="hero-image"
+            loading="lazy"
+          />
+
+
+        <!-- Search Section (overlayed on hero image) -->
+        <div class="search-section" role="search" aria-label="Search GitHub users">
+          <form class="search-form" id="searchForm">
+            <div class="search-input-container">
+              <img src="resources/Search.svg" alt="Search" class="search-icon" />
+              <input
+                type="text"
+                id="searchInput"
+                class="search-input"
+                placeholder="Enter GitHub username..."
+                value="github"
+                required
+                autocomplete="off"
+                aria-autocomplete="list"
+                aria-controls="searchSuggestions"
+              />
+            </div>
+
+            <!-- Suggestions dropdown (populated by JS) -->
+            <div id="searchSuggestions" class="search-suggestions" role="listbox" aria-label="Search suggestions" hidden></div>
+          </form>
+        </div>
+      </header>
+
+      <!-- Main Content -->
+      <main class="main-content">
+        <!-- Loading State -->
+        <div class="loading" id="loading" style="display: none;">
+          <div class="loading-spinner"></div>
+          <p>Searching for user...</p>
+        </div>
+
+        <!-- Error State -->
+        <div class="error-message" id="errorMessage" style="display: none;">
+          <p>User not found. Please try a different username.</p>
+        </div>
+
+        <!-- Profile Section -->
+        <section class="profile-section" id="profileSection">
+          <div class="profile-card">
+            <div class="profile-header">
+              <img src="" alt="User Avatar" class="profile-avatar" id="profileAvatar" />
+              <div class="profile-info">
+                <h2 class="profile-name" id="profileName"></h2>
+                <p class="profile-username" id="profileUsername"></p>
+                <p class="profile-bio" id="profileBio"></p>
+              </div>
+            </div>
+
+            <div class="profile-stats">
+              <div class="stat-item">
+                <img src="resources/Nesting.svg" alt="Followers" class="stat-icon" />
+                <span class="stat-value" id="followersCount">0</span>
+                <span class="stat-label">Followers</span>
+              </div>
+              <div class="stat-item">
+                <img src="resources/Nesting.svg" alt="Following" class="stat-icon" />
+                <span class="stat-value" id="followingCount">0</span>
+                <span class="stat-label">Following</span>
+              </div>
+              <div class="stat-item" id="locationStat" style="display: none;">
+                <img src="resources/Chield_alt.svg" alt="Location" class="stat-icon" />
+                <span class="stat-value" id="locationValue"></span>
+                <span class="stat-label">Location</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Repositories Section -->
+        <section class="repositories-section" id="repositoriesSection">
+          <div class="repositories-header">
+            <h3 class="repositories-title">Repositories</h3>
+            <a href="" target="_blank" class="view-all-link" id="viewAllLink">View all repositories</a>
+          </div>
+
+          <div class="repositories-grid" id="repositoriesGrid">
+            <!-- Repository cards will be dynamically inserted here -->
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="author-info">
+        Coded by <a href="#">Ayokanmi Adejola</a> | Challenge by
+        <a href="https://www.devchallenges.io?ref=challenge" target="_blank"
+          >devChallenges.io</a
+        >.
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
