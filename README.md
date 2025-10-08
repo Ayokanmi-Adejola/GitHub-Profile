@@ -67,7 +67,7 @@ This is a static project — no build step is required. To run it locally:
 1. Clone the repository:
 
 ```powershell
-git clone  && cd github-profile-master
+git clone https://github.com/Ayokanmi-Adejola/GitHub-Profile && cd github-profile-master
 ```
 
 2. Open `index.html` in your browser, or serve the folder using a local dev server. For example, using Python:
