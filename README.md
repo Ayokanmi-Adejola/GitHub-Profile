@@ -4,8 +4,6 @@
 
 A polished, responsive web application that lets users search for GitHub profiles, preview profile details and recent repositories, and explore results using keyboard and mouse. Built as a UI-focused challenge demonstrating modern front-end techniques, accessibility and integration with the GitHub REST API.
 
----
-
 
 ## Overview
 
@@ -17,6 +15,10 @@ Key goals:
 - Polished UX: input suggestions, keyboard navigation, loading states, and error handling.
 
 ---
+
+| Desktop | Tablet | Mobile |
+| ------- | ------ | ------ |
+| ![Desktop](./design/Desktop_1350px.jpg) | ![Tablet](./design/Tablet_1024px.jpg) | ![Mobile](./design/Mobile_412px.jpg) |
 
 ## Demo
 
