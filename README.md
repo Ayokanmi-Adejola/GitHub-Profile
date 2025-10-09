@@ -14,8 +14,6 @@ Key goals:
 - Fast, responsive layout for desktop, tablet and mobile.
 - Polished UX: input suggestions, keyboard navigation, loading states, and error handling.
 
----
-
 | Desktop | Tablet | Mobile |
 | ------- | ------ | ------ |
 | ![Desktop](./design/Desktop_1350px.jpg) | ![Tablet](./design/Tablet_1024px.jpg) | ![Mobile](./design/Mobile_412px.jpg) |
@@ -24,7 +22,7 @@ Key goals:
 
 Open the `index.html` file in a browser (no build required) or deploy to GitHub Pages / Netlify.
 
----
+
 
 ## Features
 
@@ -36,7 +34,7 @@ Open the `index.html` file in a browser (no build required) or deploy to GitHub 
 - Responsive design (mobile, tablet, desktop)
 - Accessibility-minded markup and focus styles
 
----
+
 
 ## Built with
 
@@ -60,7 +58,7 @@ github-profile-master/
 └─ thumbnail.jpg       # Project thumbnail
 ```
 
----
+
 
 ## Installation
 
@@ -79,7 +77,6 @@ python -m http.server 8080
 # then open http://localhost:8080
 ```
 
----
 
 ## Usage
 
@@ -90,7 +87,6 @@ python -m http.server 8080
 
 Errors and load states are displayed inline; the app degrades gracefully when a result is missing.
 
----
 
 ## Developer notes
 
@@ -114,7 +110,6 @@ This project uses unauthenticated requests to the GitHub REST API. Unauthenticat
 - Requests for user data and repositories are fetched in parallel.
 - Minimal third-party dependencies keep the bundle small.
 
----
 
 ## Testing
 
@@ -127,8 +122,6 @@ Manual testing checklist:
 
 Automated tests are not included in this repository; for production-grade apps, add unit tests and end-to-end tests (Jest, Playwright).
 
----
-
 ## Deployment
 
 This is a static site. Recommended hosts:
@@ -138,7 +131,6 @@ This is a static site. Recommended hosts:
 
 To deploy to GitHub Pages from the `main` branch, add the repo to GitHub and enable Pages in repo Settings.
 
----
 
 ## Contributing
 
@@ -151,7 +143,6 @@ Contributions are welcome. If you plan to add features or fix issues:
 
 Please follow semantic commits and include clear PR descriptions.
 
----
 
 ## Roadmap & enhancements
 
