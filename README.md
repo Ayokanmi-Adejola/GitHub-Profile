@@ -152,4 +152,4 @@ Potential improvements:
 - Add repository filtering, sorting and pagination.
 - Add theme toggle (light/dark) and persist preference.
 - Add caching layer or service worker for offline-friendly search.
-- Add unit & E2E tests and CI checks (lint, format, test)."# GitHub-Profile" 
+- Add unit & E2E tests and CI checks (lint, format, test).
